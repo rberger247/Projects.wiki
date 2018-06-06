@@ -1,4 +1,4 @@
-## Techology Stack 
+## Technology Stack 
 
 
 ***
